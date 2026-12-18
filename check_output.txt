@@ -1,0 +1,27 @@
+No official platform checker. The two required computations are first.
+
+$ python -IB submission/sparse.py
+Sparse branch: 18 positive rectangles; exact budget slack 12910544612910136003637/126705408096313476562500
+Control rejected: ('unresolved', 1, 219/200)
+Control rejected: over budget
+
+$ python -IB submission/verify.py
+rings 206 budget slack [0.024425545552044289480570142899263083645446 +/- 4.16e-43]
+boxes 6146933 tested leaves 4606274 maximum depth 17 unresolved 0
+COVER VERIFIED
+Both the strict cost test and the meridian cover passed.
+
+$ python -B submission/controls.py
+23 bad inputs or excessive budgets rejected
+rings 3 budget slack [1.73281247655290376610648948494027870864545 +/- 3.98e-42]
+correctly rejected: boxes 14298 tested leaves 10658 maximum depth 22 unresolved 5
+rings 103 budget slack [0.851647205029844420324686353836763083645446 +/- 5.05e-43]
+correctly rejected: boxes 5345 tested leaves 3847 maximum depth 22 unresolved 5
+
+$ python -B submission/inversion.py
+Inversion check: 4608 strictly positive Bernstein coefficients
+
+$ python -B submission/crosscheck.py
+independent direct azimuth checks 32 max error 2.512962060663426e-12
+numerical cost margin 0.024425545552044348
+173633 polar samples; minimum numerical slack 1.560843492870418e-05
